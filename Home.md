@@ -38,8 +38,7 @@ Learn how EnsembleLab is structured internally, how its modules interact, and th
 
 Learn how molecular conformational ensembles are generated, including RDKit embedding, conformer identifiers, reproducibility, and generation provenance.
 
-### Optimization
-
+### [Optimization](https://github.com/dhruvavirneni/ensemblelab/wiki/Optimization)
 Learn about the available optimization backends, hierarchical optimization workflows, energies, convergence, and computational provenance.
 
 ### Filtering
