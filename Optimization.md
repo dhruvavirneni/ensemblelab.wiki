@@ -1,5 +1,3 @@
-# Optimize
-
 ## Overview
 `optimize()` accepts a method name and returns a new `Ensemble`; it does not change the input ensemble. The returned RDKit and ASE coordinates remain synchronized.
 
