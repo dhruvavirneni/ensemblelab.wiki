@@ -34,31 +34,23 @@ Understand the fundamental objects and ideas behind EnsembleLab, including molec
 
 Learn how EnsembleLab is structured internally, how its modules interact, and the design principles behind the library.
 
-### Generation
+### [Generation](https://github.com/dhruvavirneni/ensemblelab/wiki/Generation)
 
 Learn how molecular conformational ensembles are generated, including RDKit embedding, conformer identifiers, reproducibility, and generation provenance.
 
 ### [Optimization](https://github.com/dhruvavirneni/ensemblelab/wiki/Optimization)
 Learn about the available optimization backends, hierarchical optimization workflows, energies, convergence, and computational provenance.
 
-### Filtering
+### [Filtration](https://github.com/dhruvavirneni/ensemblelab/wiki/Filtration)
 
 Learn how conformers are selected and removed based on population, energy, structural similarity, and other criteria.
 
 ### Analysis
 
 Explore the analytical tools used to characterize conformational ensembles, including RMSD, torsions, molecular descriptors, clustering, and conformational landscapes.
-
-#### Descriptors
-
-Reference for molecular and conformer-level descriptors calculated by EnsembleLab.
-
-#### RMSD Analysis
-Detailed documentation for pairwise RMSD calculations, RMSD matrices, structural comparison, and visualization.
-
-#### Torsional Analysis
-
-Documentation for identifying, measuring, and analyzing molecular torsions across an ensemble.
+* **Descriptors:** Reference for molecular and conformer-level descriptors calculated by EnsembleLab.
+* **RMSD Analysis:** Detailed documentation for pairwise RMSD calculations, RMSD matrices, structural comparison, and visualization.
+* **Torsional Analysis:** Documentation for identifying, measuring, and analyzing molecular torsions across an ensemble.
 
 ### Clustering
 
@@ -68,19 +60,19 @@ Methods for grouping conformers according to structural or conformational simila
 
 Higher-level analysis combining structural, torsional, energetic, and population information to characterize conformational space.
 
-### API Reference - COMING SOON
-
 ### Examples
 
 Practical examples demonstrating common EnsembleLab workflows, from basic ensemble generation to more advanced conformational analysis.
 
-### Research Workflows - COMING SOON
-
-### Contributing - COMING SOON
-
 ### Changelog
 
 A record of major changes, new features, and breaking changes across EnsembleLab releases.
+
+### API Reference - COMING SOON
+
+### Research Workflows - COMING SOON
+
+### Contributing - COMING SOON
 
 ## A note on the project
 
