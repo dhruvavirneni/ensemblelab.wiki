@@ -45,7 +45,7 @@ Learn about the available optimization backends, hierarchical optimization workf
 
 Learn how conformers are selected and removed based on population, energy, structural similarity, and other criteria.
 
-### Analysis
+### [Analysis](https://github.com/dhruvavirneni/ensemblelab/wiki/Analysis)
 
 Explore the analytical tools used to characterize conformational ensembles, including RMSD, torsions, molecular descriptors, clustering, and conformational landscapes.
 * **Descriptors:** Reference for molecular and conformer-level descriptors calculated by EnsembleLab.
