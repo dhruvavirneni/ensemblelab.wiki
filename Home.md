@@ -5,7 +5,9 @@ Welcome to the **EnsembleLab wiki**!
 
 EnsembleLab is an open source Python library for computational chemistry focused on **molecular conformational ensembles**: generating, optimizing, filtering, and analyzing the diverse structures a molecule can adopt.
 
-The project is built around the idea that a conformational ensemble is more useful as a scientific object than as a collection of independent molecular structures. EnsembleLab provides tools for working with these ensembles throughout a computational workflow, from initial conformer generation through structural, energetic, and population analysis.
+The project is built around the idea that a conformational ensemble is more useful as a scientific object than as a collection of independent molecular structures. EnsembleLab provides tools to work with these ensembles throughout a computational workflow, from initial conformer generation to structural, energetic, and population analysis.
+
+**Current Focus**: Developing a convergence algorithm that maps molecule sizes to optimized conformer counts in generated ensembles. Output N counts should represent the minimum number of conformers needed for the resulting ensemble to accurately represent molecular properties.
 
 ## What can EnsembleLab do?
 
