@@ -25,6 +25,11 @@ EnsembleLab currently provides tools for:
 
 The library integrates established computational chemistry packages such as **RDKit**, **ASE**, and **xTB** while providing higher level abstractions for ensemble-based workflows.
 
+## Current Focus
+**How many conformers are enough?**
+
+Computational conformer generation often requires choosing a sampling size in advance. EnsembleLab is being used to investigate how sampling size affects ensemble-level structural and energetic properties, with the eventual goal of developing ML-based methods for choosing an appropriate sampling size for a given molecule. This can be done through the analysis of the convergence of ensemble-wide metrics (such as conformer population or entropy spreads) as conformer sample size increases, mapping where changes in such metrics become negligible.
+
 ## Documentation
 
 The wiki is organized around the major components of EnsembleLab:
