@@ -37,7 +37,7 @@ For each sampling size, I will calculate metrics such as minimum energy, pairwis
  7. test ML model, using molecule input and other quick molecular metrics like logP, etc. etc. as parameters and outputting optimal n (sample size) for effectively using this molecule for ensemble analysis
  8. possibly build a web app interface that maintains records of ML analyses conducted and runs new ones to output n if an inputted molecule hasn't been analyzed by anyone yet (much later)
 
-# Ensemble-wide analysis modules (to be tracked by convergenced analysis)
+# Ensemble-wide analysis modules (to be tracked by convergence analysis)
 ## Conformer Energies
 
 ### Metric identity and scope
