@@ -34,13 +34,6 @@ Computational conformer generation often requires choosing a sampling size in ad
 
 The wiki is organized around the major components of EnsembleLab:
 
-### Core Concepts:
-Understand the fundamental objects and ideas behind EnsembleLab, including molecules, conformers, ensembles, and the distinction between molecular and conformer-level properties.
-
-### Architecture
-
-Learn how EnsembleLab is structured internally, how its modules interact, and the design principles behind the library.
-
 ### [Generation](https://github.com/dhruvavirneni/ensemblelab/wiki/Generation)
 
 Learn how molecular conformational ensembles are generated, including RDKit embedding, conformer identifiers, reproducibility, and generation provenance.
