@@ -54,9 +54,9 @@ Explore the analytical tools used to characterize conformational ensembles, incl
 
 Practical examples demonstrating common EnsembleLab workflows, from basic ensemble generation to more advanced conformational analysis.
 
-### Changelog
+### [Changelog](https://github.com/dhruvavirneni/ensemblelab/wiki/Changelog)
 
-A record of major changes, new features, and breaking changes across EnsembleLab releases.
+A record of major changes, new features, and breaking changes across EnsembleLab releases. The wiki changelog will only be updated on new patches or releases. Check here for a fully up to date changelog: [CHANGELOG.MD](https://github.com/dhruvavirneni/ensemblelab/blob/main/CHANGELOG.md)
 
 ### API Reference - COMING SOON
 
