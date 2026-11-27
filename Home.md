@@ -52,16 +52,6 @@ Explore the analytical tools used to characterize conformational ensembles, incl
 * **RMSD Analysis:** Detailed documentation for pairwise RMSD calculations, RMSD matrices, structural comparison, and visualization.
 * **Torsional Analysis:** Documentation for identifying, measuring, and analyzing molecular torsions across an ensemble.
 
-### Clustering
-
-Methods for grouping conformers according to structural or conformational similarity.
-
-### Conformational Analysis
-
-Higher-level analysis combining structural, torsional, energetic, and population information to characterize conformational space.
-
-### Examples
-
 Practical examples demonstrating common EnsembleLab workflows, from basic ensemble generation to more advanced conformational analysis.
 
 ### Changelog
